@@ -1,8 +1,9 @@
-# Turborepo starter
+# ``` <ARENA/> ```
 
-This Turborepo starter is maintained by the Turborepo core team.
 
-## Using this example
+```<Arena/>``` is a online competetive programming matchmaking app that lets users to compete one on one with other users to see who can code better !!!
+
+<!-- ## Using this example
 
 Run the following command:
 
@@ -156,4 +157,4 @@ Learn more about the power of Turborepo:
 - [Remote Caching](https://turborepo.dev/docs/core-concepts/remote-caching)
 - [Filtering](https://turborepo.dev/docs/crafting-your-repository/running-tasks#using-filters)
 - [Configuration Options](https://turborepo.dev/docs/reference/configuration)
-- [CLI Usage](https://turborepo.dev/docs/reference/command-line-reference)
+- [CLI Usage](https://turborepo.dev/docs/reference/command-line-reference) -->
