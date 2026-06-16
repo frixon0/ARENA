@@ -20,5 +20,9 @@
   "workspaces": [
     "apps/*",
     "packages/*"
-  ]
+  ],
+  "dependencies": {
+    "@auth/prisma-adapter": "^2.11.2",
+    "next-auth": "^4.24.14"
+  }
 }
